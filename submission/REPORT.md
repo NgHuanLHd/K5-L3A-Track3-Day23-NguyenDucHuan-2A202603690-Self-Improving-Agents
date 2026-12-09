@@ -1,5 +1,8 @@
 # Báo cáo quyết định
 
+**Họ tên:** Nguyễn Đức Huân  
+**MSSV:** 2A202603690
+
 ## Điều kiện đo
 
 | Mục | Ghi nhận |

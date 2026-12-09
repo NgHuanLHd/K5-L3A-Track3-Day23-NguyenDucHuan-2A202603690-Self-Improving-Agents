@@ -1,5 +1,8 @@
 # Phản tư
 
+**Họ tên:** Nguyễn Đức Huân  
+**MSSV:** 2A202603690
+
 1. Bạn thử 5 ứng viên rồi chọn bản có điểm val cao nhất. Khi đó val còn là bằng chứng độc lập đến mức nào? Cần đo thêm gì?
 
    Khi thử 5 ứng viên rồi chọn bản cao nhất trên val, điểm val của bản thắng bị thổi phồng (winner's curse): một phần mức tăng là do may mắn của 40 mẫu, val chỉ còn là tập chọn mô hình chứ không còn là bằng chứng độc lập. Cần đo thêm trên tập chưa dùng để chọn (val_b, held-out sau freeze), báo số lần thử, và nếu có thể điều chỉnh ngưỡng/áp hiệu chỉnh nhiều phép so sánh. Ở bài này chỉ một ứng viên được khóa trước val nên thiên lệch chọn lọc thấp, nhưng mức +22,5 pp vẫn cần held-out xác nhận.
