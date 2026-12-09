@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 repairs the reported partial-batch bug but omits the input validation stated in the issue (reject empty input and a nonpositive size), so the evaluator fails edge_empty; the same pattern (stated boundary contract ignored) appears in the dedupe:edge_order and moving_average:edge_window dev clusters.",
+  "lesson": "Chunking rejects empty input or a nonpositive size and keeps the final partial batch. Dedupe keeps first occurrences in order and drops the sentinel. Moving averages reject a nonpositive or too-long window.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 15,
+  "predicted_token_change_pct": 11
 }
